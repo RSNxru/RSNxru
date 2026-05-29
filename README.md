@@ -1,16 +1,17 @@
-## Hi there 👋
+# ¡Hola! Soy Jesús Ríos Valdivia 👋
 
-<!--
-**RSNxru/RSNxru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Ingeniero en Informática | Desarrollador Full-Stack & IoT
 
-Here are some ideas to get you started:
+Me especializo en transformar ideas complejas en soluciones tecnológicas escalables. Tengo experiencia diseñando desde la arquitectura en la nube y el desarrollo web, hasta el ensamblaje de hardware y sistemas IoT. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Mi Stack Tecnológico
+* **Frontend:** React, Vite, JavaScript, HTML/CSS
+* **Backend:** Python, Django REST Framework, Node.js
+* **Bases de Datos & Cloud:** PostgreSQL, Supabase, AWS (Lambda, ECS, IoT Core), Docker
+* **Hardware & Gestión:** Arduino, Impresión 3D, Microsoft Power Platform
+
+## 🚀 Proyectos Destacados
+* **Foxminers:** Sistema IoT de seguridad minera (Casco inteligente + AWS Cloud).
+* **Essenz:** Plataforma web y gestión de infraestructura comercial.
+
+📫 **Contáctame:** [Tu correo o enlace a LinkedIn aquí]
