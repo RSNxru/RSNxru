@@ -14,4 +14,4 @@ Me especializo en transformar ideas complejas en soluciones tecnológicas escala
 * **Foxminers:** Sistema IoT de seguridad minera (Casco inteligente + AWS Cloud).
 * **Essenz:** Plataforma web y gestión de infraestructura comercial.
 
-📫 **Contáctame:** [Tu correo o enlace a LinkedIn aquí]
+📫 **Contáctame:** rsva.jesus@gmail.com
